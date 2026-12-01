@@ -1,0 +1,1 @@
+unit L-meta-114721 (merged upstream, test only) | module PEqualNP.Outside.L_meta_114721 | import PEqualNP.Defs | no lease | regen with row order quals=1 kR=148 (best of 300k trials) | EXPECT HEAVY ~7 GB, 164s class | goal: measure peak vs 6.0 GB target | report exit/secs/peak-RSS
