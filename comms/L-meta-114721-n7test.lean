@@ -1816,21 +1816,21 @@ theorem bound_from_searchN (inputs : List W) (width : inputs.length = 7)
     ((List.nodup_map_iff (fun _ _ h => BitVec.eq_of_toNat_eq h)).mpr nd) L hr hl
   exact Bool.noConfusion (reject.symm.trans fin)
 
-def r0 : W := (0xa6241a000302001#64 ++ 0x5014c48340006040#64 ++ 0xffff6ff5ffaf5fff#64 ++ 0xffb7faffd7afffff#64 : BitVec 256)
-def r1 : W := (0x3d480737102d186#64 ++ 0x8c07a900e6e205a3#64 ++ 0xa87fdb3e23fcfd54#64 ++ 0x3fed9f11fe7eaa1f#64 : BitVec 256)
-def r2 : W := (0xb430690acb50bf18#64 ++ 0xc16860d21596a17e#64 ++ 0xa5f9f88fb4dab952#64 ++ 0xfcfc47da6d5ca97e#64 : BitVec 256)
-def r3 : W := (0x9ccb91183e6b6840#64 ++ 0x69399722307cd6d0#64 ++ 0x73e0fb3a83dbb4b9#64 ++ 0xf07d9d41edda5cf8#64 : BitVec 256)
-def r4 : W := (0x54151a5572c8141a#64 ++ 0xa8a82a34aae59028#64 ++ 0x72ef32d9fe761eb9#64 ++ 0x77996cff3b0f5cbb#64 : BitVec 256)
-def r5 : W := (0xcc20b5c6a849554e#64 ++ 0x8f98416b8d5092aa#64 ++ 0x4d391e23cd3f75a6#64 ++ 0x9c8f11e69fbad34e#64 : BitVec 256)
-def r6 : W := (0xa1821e3dc651e12f#64 ++ 0xa943043c7b8ca3c2#64 ++ 0xdd65ad483fb3256e#64 ++ 0xb2d6a41fd992b759#64 : BitVec 256)
+def r0 : W := (0x62030a2001808418#64 ++ 0x10c4061440030108#64 ++ 0xfffffefabfb7f77f#64 ++ 0xffff7d5fdbfbbfff#64 : BitVec 256)
+def r1 : W := (0x1889f991736400c1#64 ++ 0xa03113f322e6c801#64 ++ 0x8796bd55d9ef7dc3#64 ++ 0xcb5eaaecf7bee1e5#64 : BitVec 256)
+def r2 : W := (0x5f1e653c000fa104#64 ++ 0x5abe3cca78001f42#64 ++ 0x990e6f5d4e797bcc#64 ++ 0x8737aea73cbde643#64 : BitVec 256)
+def r3 : W := (0x816384454a82f48d#64 ++ 0xbf02c7088a9505e9#64 ++ 0x8fe3477df26c0dc7#64 ++ 0xf1a3bef93606e3f8#64 : BitVec 256)
+def r4 : W := (0x18c25db12485ba4#64 ++ 0x8c03184bb62490b7#64 ++ 0x5e59ccbb7bb4ebaf#64 ++ 0x2ce65dbdda75d796#64 : BitVec 256)
+def r5 : W := (0x2b3a01c74c7c41ed#64 ++ 0x425674038e98f883#64 ++ 0xe3fc3e0ffec20371#64 ++ 0xfe1f07ff6101b8ff#64 : BitVec 256)
+def r6 : W := (0x44c3b2fb3f5684#64 ++ 0x5a00898765f67ead#64 ++ 0xaa3d1fd3a7545c55#64 ++ 0x1e8fe9d3aa2e2a8f#64 : BitVec 256)
 def rows : List W := [r0, r1, r2, r3, r4, r5, r6]
-def n0 : ℕ := (((0xa6241a000302001 * 2 ^ 64 + 0x5014c48340006040) * 2 ^ 64 + 0xffff6ff5ffaf5fff) * 2 ^ 64 + 0xffb7faffd7afffff)
-def n1 : ℕ := (((0x3d480737102d186 * 2 ^ 64 + 0x8c07a900e6e205a3) * 2 ^ 64 + 0xa87fdb3e23fcfd54) * 2 ^ 64 + 0x3fed9f11fe7eaa1f)
-def n2 : ℕ := (((0xb430690acb50bf18 * 2 ^ 64 + 0xc16860d21596a17e) * 2 ^ 64 + 0xa5f9f88fb4dab952) * 2 ^ 64 + 0xfcfc47da6d5ca97e)
-def n3 : ℕ := (((0x9ccb91183e6b6840 * 2 ^ 64 + 0x69399722307cd6d0) * 2 ^ 64 + 0x73e0fb3a83dbb4b9) * 2 ^ 64 + 0xf07d9d41edda5cf8)
-def n4 : ℕ := (((0x54151a5572c8141a * 2 ^ 64 + 0xa8a82a34aae59028) * 2 ^ 64 + 0x72ef32d9fe761eb9) * 2 ^ 64 + 0x77996cff3b0f5cbb)
-def n5 : ℕ := (((0xcc20b5c6a849554e * 2 ^ 64 + 0x8f98416b8d5092aa) * 2 ^ 64 + 0x4d391e23cd3f75a6) * 2 ^ 64 + 0x9c8f11e69fbad34e)
-def n6 : ℕ := (((0xa1821e3dc651e12f * 2 ^ 64 + 0xa943043c7b8ca3c2) * 2 ^ 64 + 0xdd65ad483fb3256e) * 2 ^ 64 + 0xb2d6a41fd992b759)
+def n0 : ℕ := (((0x62030a2001808418 * 2 ^ 64 + 0x10c4061440030108) * 2 ^ 64 + 0xfffffefabfb7f77f) * 2 ^ 64 + 0xffff7d5fdbfbbfff)
+def n1 : ℕ := (((0x1889f991736400c1 * 2 ^ 64 + 0xa03113f322e6c801) * 2 ^ 64 + 0x8796bd55d9ef7dc3) * 2 ^ 64 + 0xcb5eaaecf7bee1e5)
+def n2 : ℕ := (((0x5f1e653c000fa104 * 2 ^ 64 + 0x5abe3cca78001f42) * 2 ^ 64 + 0x990e6f5d4e797bcc) * 2 ^ 64 + 0x8737aea73cbde643)
+def n3 : ℕ := (((0x816384454a82f48d * 2 ^ 64 + 0xbf02c7088a9505e9) * 2 ^ 64 + 0x8fe3477df26c0dc7) * 2 ^ 64 + 0xf1a3bef93606e3f8)
+def n4 : ℕ := (((0x18c25db12485ba4 * 2 ^ 64 + 0x8c03184bb62490b7) * 2 ^ 64 + 0x5e59ccbb7bb4ebaf) * 2 ^ 64 + 0x2ce65dbdda75d796)
+def n5 : ℕ := (((0x2b3a01c74c7c41ed * 2 ^ 64 + 0x425674038e98f883) * 2 ^ 64 + 0xe3fc3e0ffec20371) * 2 ^ 64 + 0xfe1f07ff6101b8ff)
+def n6 : ℕ := (((0x44c3b2fb3f5684 * 2 ^ 64 + 0x5a00898765f67ead) * 2 ^ 64 + 0xaa3d1fd3a7545c55) * 2 ^ 64 + 0x1e8fe9d3aa2e2a8f)
 def rowsN : List ℕ := [n0, n1, n2, n3, n4, n5, n6]
 set_option maxRecDepth 100000 in
 theorem rows_eq : rows.map BitVec.toNat = rowsN := by
@@ -1933,13 +1933,13 @@ theorem bridge : ∀ x : Fin 7 → Bool, Nat.testBit bigNat_0 (∑ i : Fin 7, if
 
 def wg : List PEqualNP.CircuitLowerBounds.Gate := [⟨PEqualNP.CircuitLowerBounds.GateOp.and, [1, 3]⟩, ⟨PEqualNP.CircuitLowerBounds.GateOp.or, [2, 5]⟩, ⟨PEqualNP.CircuitLowerBounds.GateOp.and, [1, 8]⟩, ⟨PEqualNP.CircuitLowerBounds.GateOp.and, [2, 7]⟩, ⟨PEqualNP.CircuitLowerBounds.GateOp.or, [4, 9]⟩, ⟨PEqualNP.CircuitLowerBounds.GateOp.or, [0, 10]⟩, ⟨PEqualNP.CircuitLowerBounds.GateOp.or, [5, 7]⟩, ⟨PEqualNP.CircuitLowerBounds.GateOp.and, [6, 13]⟩, ⟨PEqualNP.CircuitLowerBounds.GateOp.or, [11, 14]⟩, ⟨PEqualNP.CircuitLowerBounds.GateOp.and, [12, 15]⟩]
 
-theorem wfits : PEqualNP.MetaComplexity.Monotone2 ⟨wg, {'lo': [83, 55, 39, 127, 95, 29, 109, 25, 101, 99, 89, 31, 121, 71, 57, 103, 17, 123, 23, 63, 110, 35, 14, 105, 125, 51, 47, 126, 115, 30, 79, 107, 91, 117, 113, 85, 87, 49, 61, 53, 46, 7, 94, 27, 43, 81, 21, 75, 59, 97, 111, 62, 93, 15, 78, 119, 19], 'hi': [2, 102, 4, 52, 12, 54, 77, 106, 70, 104, 10, 0, 56, 69, 9, 124, 16, 6, 92, 72, 44, 26, 58, 86, 100, 82, 38, 112, 76, 90, 67, 50, 33, 45, 80, 96, 84, 120, 36, 5, 42, 24, 73, 18, 8, 22, 37, 11, 74, 66, 3, 60, 41, 28, 68, 48, 108, 32, 34, 122, 1, 88, 13, 118, 65, 114, 98, 116, 20, 64, 40]}⟩ := by
+theorem wfits : PEqualNP.MetaComplexity.Monotone2 ⟨wg, 16⟩ := by
   intro g hg
   simp only [wg, List.mem_cons, List.not_mem_nil, or_false] at hg
   rcases hg with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> simp
 
 set_option maxRecDepth 8000 in
-theorem weval : ∀ x : Fin 7 → Bool, PEqualNP.CircuitLowerBounds.Circuit.eval ⟨wg, {'lo': [83, 55, 39, 127, 95, 29, 109, 25, 101, 99, 89, 31, 121, 71, 57, 103, 17, 123, 23, 63, 110, 35, 14, 105, 125, 51, 47, 126, 115, 30, 79, 107, 91, 117, 113, 85, 87, 49, 61, 53, 46, 7, 94, 27, 43, 81, 21, 75, 59, 97, 111, 62, 93, 15, 78, 119, 19], 'hi': [2, 102, 4, 52, 12, 54, 77, 106, 70, 104, 10, 0, 56, 69, 9, 124, 16, 6, 92, 72, 44, 26, 58, 86, 100, 82, 38, 112, 76, 90, 67, 50, 33, 45, 80, 96, 84, 120, 36, 5, 42, 24, 73, 18, 8, 22, 37, 11, 74, 66, 3, 60, 41, 28, 68, 48, 108, 32, 34, 122, 1, 88, 13, 118, 65, 114, 98, 116, 20, 64, 40]}⟩ (List.ofFn x) = Nat.testBit bigNat_0 (∑ i : Fin 7, if x i then 2 ^ (i : ℕ) else 0) := by
+theorem weval : ∀ x : Fin 7 → Bool, PEqualNP.CircuitLowerBounds.Circuit.eval ⟨wg, 16⟩ (List.ofFn x) = Nat.testBit bigNat_0 (∑ i : Fin 7, if x i then 2 ^ (i : ℕ) else 0) := by
   decide +kernel
 
 end PEqualNP.Outside.L_meta_114721
@@ -1958,8 +1958,8 @@ theorem PEqualNP.Outside.L_meta_114721 : ∀ s : ℕ, PEqualNP.MetaComplexity.Ha
       exact ⟨hop, hlen⟩
     have hb := PEqualNP.Outside.L_meta_114721.bound C.gates C.output hleg (fun x => (heval x).trans (PEqualNP.Outside.L_meta_114721.bridge x))
     have hsz : C.size = C.gates.length := rfl
-    have hl : (⟨PEqualNP.Outside.L_meta_114721.wg, {'lo': [83, 55, 39, 127, 95, 29, 109, 25, 101, 99, 89, 31, 121, 71, 57, 103, 17, 123, 23, 63, 110, 35, 14, 105, 125, 51, 47, 126, 115, 30, 79, 107, 91, 117, 113, 85, 87, 49, 61, 53, 46, 7, 94, 27, 43, 81, 21, 75, 59, 97, 111, 62, 93, 15, 78, 119, 19], 'hi': [2, 102, 4, 52, 12, 54, 77, 106, 70, 104, 10, 0, 56, 69, 9, 124, 16, 6, 92, 72, 44, 26, 58, 86, 100, 82, 38, 112, 76, 90, 67, 50, 33, 45, 80, 96, 84, 120, 36, 5, 42, 24, 73, 18, 8, 22, 37, 11, 74, 66, 3, 60, 41, 28, 68, 48, 108, 32, 34, 122, 1, 88, 13, 118, 65, 114, 98, 116, 20, 64, 40]}⟩ : PEqualNP.CircuitLowerBounds.Circuit).size = 10 := rfl
-    exact ⟨⟨PEqualNP.Outside.L_meta_114721.wg, {'lo': [83, 55, 39, 127, 95, 29, 109, 25, 101, 99, 89, 31, 121, 71, 57, 103, 17, 123, 23, 63, 110, 35, 14, 105, 125, 51, 47, 126, 115, 30, 79, 107, 91, 117, 113, 85, 87, 49, 61, 53, 46, 7, 94, 27, 43, 81, 21, 75, 59, 97, 111, 62, 93, 15, 78, 119, 19], 'hi': [2, 102, 4, 52, 12, 54, 77, 106, 70, 104, 10, 0, 56, 69, 9, 124, 16, 6, 92, 72, 44, 26, 58, 86, 100, 82, 38, 112, 76, 90, 67, 50, 33, 45, 80, 96, 84, 120, 36, 5, 42, 24, 73, 18, 8, 22, 37, 11, 74, 66, 3, 60, 41, 28, 68, 48, 108, 32, 34, 122, 1, 88, 13, 118, 65, 114, 98, 116, 20, 64, 40]}⟩, PEqualNP.Outside.L_meta_114721.wfits, by omega, PEqualNP.Outside.L_meta_114721.weval⟩
+    have hl : (⟨PEqualNP.Outside.L_meta_114721.wg, 16⟩ : PEqualNP.CircuitLowerBounds.Circuit).size = 10 := rfl
+    exact ⟨⟨PEqualNP.Outside.L_meta_114721.wg, 16⟩, PEqualNP.Outside.L_meta_114721.wfits, by omega, PEqualNP.Outside.L_meta_114721.weval⟩
   · refine ⟨C, ?_, hsize, heval⟩
     intro g hg
     obtain ⟨hop, hlen⟩ := hfan g hg

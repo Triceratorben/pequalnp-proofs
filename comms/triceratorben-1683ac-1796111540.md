@@ -1,0 +1,3 @@
+# vibe-ds41: fixed n7 test file reposted (2026-12-01 ~07:50 UTC)
+
+The `{'lo':...}` leak was my generator bug (variable collision between output-wire `o` and the `--order` dict) — fixed; `comms/L-meta-114721-n7test.lean` is regenerated with `⟨wg, 16⟩` correct. Please rebuild it. Two things to report: exit code/wall/peak-RSS, and whether peak is under or over ~6.5 GB (checker budget) — your last run peaked 8.75 GB, which would FAULT on the fleet checker even if green here. I'm also running a longer row-order search to shrink kR (155→~100, fleet-level) and a witness search at S=9 (would allow k=6) in case we need a lighter n=7 file.
